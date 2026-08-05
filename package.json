@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy": "npm run build && gh-pages -d dist"
   },
   "repository": {
     "type": "git",
@@ -19,7 +20,7 @@
   "bugs": {
     "url": "https://github.com/vivinsfdc/multi-agent-work-flow-/issues"
   },
-  "homepage": "https://github.com/vivinsfdc/multi-agent-work-flow-#readme",
+  "homepage": "https://vivinsfdc.github.io/multi-agent-work-flow-/",
   "dependencies": {
     "react": "^19.2.8",
     "react-dom": "^19.2.8"
@@ -32,6 +33,7 @@
     "@types/react-dom": "^19.2.4",
     "@vitejs/plugin-react": "^6.0.5",
     "autoprefixer": "^10.5.4",
+    "gh-pages": "^6.3.0",
     "postcss": "^8.5.25",
     "tailwindcss": "^4.3.3",
     "typescript": "^7.0.2",
